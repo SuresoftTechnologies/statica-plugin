@@ -1,5 +1,7 @@
 # STATICA — AI Agent for STATIC Static Analysis
 
+[![SuresoftTechnologies/statica-plugin MCP server](https://glama.ai/mcp/servers/SuresoftTechnologies/statica-plugin/badges/score.svg)](https://glama.ai/mcp/servers/SuresoftTechnologies/statica-plugin)
+
 > 한국어: [README.ko.md](README.ko.md)
 
 STATICA (STATIC AI Agent) is an AI agent that lets you use STATIC static analysis in coding agents such as Claude Code, Codex CLI, Cursor, and GitHub Copilot. Whenever code changes during a coding session, STATICA re-analyzes only the changed files and reports the result, so your STATIC workspace stays current without a full rebuild. It also connects new projects to STATIC, manages the STATIC server project, and corrects C/C++ analysis configuration when STATIC can't analyze a file.
